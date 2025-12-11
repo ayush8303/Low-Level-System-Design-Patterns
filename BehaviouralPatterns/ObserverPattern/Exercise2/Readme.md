@@ -40,9 +40,3 @@ Each stock contains:
 - After removing one observer, only the remaining observer should continue receiving updates.
 - Output should clearly indicate which investors received notifications, demonstrating the Observer Design Pattern in action.
 
----
-
-## Instructions
-
-- Complete **only the TODOs** provided in the code.
-- **Do not modify** any part of the code outside the specified TODO sections.
